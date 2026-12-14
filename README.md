@@ -1,100 +1,189 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:1F6FEB&height=140&section=header&text=Mridul%20Jaiswal&fontSize=40&fontColor=ffffff&fontAlignY=42&desc=I%20build%20AI%20agents%2C%20full-stack%20apps%2C%20and%20real-time%20backends&descSize=15&descAlignY=72" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Mridul Jaiswal: Product Engineer Intern at FAS FAS LABS and open-source contributor">
+</picture>
 
-<a href="https://www.linkedin.com/in/mridul-jaiswal"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/FrustratedBoy420?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
+<a href="https://portfolio-seven-nu-ebcx2eam81.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Instrument+Sans&weight=600&size=20&duration=2600&pause=900&color=2DA44E&center=true&vCenter=true&width=620&lines=I+build+APIs+and+real-time+apps;I+fix+bugs+in+HoloViz%2C+Cytoscape+and+AOSSIE;Shipped+ArrowVerse+on+Google+Play;Product+Engineer+Intern+%40+FAS+FAS+LABS" alt="I build APIs and real-time apps"/></a>
+
+<a href="https://portfolio-seven-nu-ebcx2eam81.vercel.app"><img src="https://img.shields.io/badge/Portfolio-161616?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>&nbsp;<a href="https://portfolio-seven-nu-ebcx2eam81.vercel.app/Resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-17763F?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Résumé"/></a>&nbsp;<a href="https://www.linkedin.com/in/mridul-jaiswal/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;<a href="mailto:jaiswalmridul396@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
 
-<br/>
+## 👋 Right now
 
-```ts
-const mridul = {
-  studying: "Computer Science @ VIT Bhopal",
-  writes:   ["TypeScript", "Python", "JavaScript", "Java"],
-  builds:   ["AI agents", "full-stack web apps", "real-time backends", "ML pipelines"],
-  contributesTo: ["cytoscape-web", "nodejs/userland-migrations", "zulipbot", "AOSSIE"],
-};
-```
+- 🧑‍💻 **Product Engineer Intern at [FAS FAS LABS](https://www.fasfaslabs.com/)** since June 2026: production features across frontend and backend, API integration, testing and performance work.
+- 🔧 **Fixing bugs in open source:** merged pull requests in **HoloViz Panel**, **Cytoscape Web** and **AOSSIE**, with codemods for **Node.js** and fixes for Zulip, Plone, SunPy and Expo in review.
+- 🎯 Preparing for **Google Summer of Code 2027**.
+- 🎓 B.Tech Computer Science at **VIT Bhopal**, class of 2028.
 
-## Projects
+## 🌱 Open source
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-#### 🛰️ [SatQuery AI](https://github.com/FrustratedBoy420/SatQuery)
-Agentic vision-language assistant for satellite imagery. Upload imagery, ask in plain language. It picks the specialist model, checks the imagery can support the question, and answers with evidence.
+<img src="https://github.com/holoviz.png?size=80" width="28" align="left"/>&nbsp;**[HoloViz Panel](https://github.com/holoviz/panel/pulls?q=is%3Apr+author%3AFrustratedBoy420)**<br/>
+<sub>Python data apps · **6 merged**</sub>
 
-<sub>Smart India Hackathon 2026 · ISRO problem statement</sub><br/>
-<sub>`Python` `TypeScript` `React` `Three.js` `Docker`</sub>
-
-</td>
-<td width="50%" valign="top">
-
-#### 💬 [Chat Agent](https://github.com/FrustratedBoy420/minimi-chat-agent)
-Chat agent with web search and memory. Tells you, with sources and dates, what changed since you last asked about something. Falls back to other models when one fails.
-
-<sub>Built for a hiring challenge</sub><br/>
-<sub>`Next.js` `TypeScript` `AI SDK` `PGlite` `Tavily` `Vitest`</sub>
+Sharp Matplotlib plots on high-DPI screens, Styler cell styles on hierarchical Tabulator rows, input-widget heights in the Material and Fast designs.
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-#### 🏹 ArrowVerse
-Mobile arrow puzzle game with 50 handcrafted levels and multiplayer rooms.
+<img src="https://github.com/cytoscape.png?size=80" width="28" align="left"/>&nbsp;**[Cytoscape Web](https://github.com/cytoscape/cytoscape-web/pulls?q=is%3Apr+author%3AFrustratedBoy420)**<br/>
+<sub>Network analysis · **6 merged**</sub>
 
-- [Game](https://github.com/FrustratedBoy420/Arrow-Game) · Expo, React Native, Vitest
-- [Backend](https://github.com/FrustratedBoy420/Arrow-Game-Backend) · Vercel serverless, Pusher, Upstash Redis
-- [Admin dashboard](https://github.com/FrustratedBoy420/arrow-game-admin) · live lobbies and level editor
-
-<sub>`TypeScript` `React Native` `Node.js` `Redis`</sub>
+Shared selection restored on startup, clipboard errors reported honestly, docs brought up to date with release 1.1.0.
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-#### 🧭 [ReqGen](https://github.com/FrustratedBoy420/ReqGen)
-Turns a project idea into a plan: scope, features, timeline, cost, and tech stack. Users sign in and keep their project history.
+<img src="https://github.com/AOSSIE-Org.png?size=80" width="28" align="left"/>&nbsp;**[AOSSIE](https://github.com/AOSSIE-Org/IndexedDB-Import-Export/pull/130)**<br/>
+<sub>IndexedDB Import-Export · **1 merged**</sub>
 
-<sub>[Live demo](https://req-gen-chi.vercel.app)</sub><br/>
-<sub>`React 19` `Vite` `Express` `MongoDB` `JWT`</sub>
+The existing database now stays intact when an overwrite import is blocked, so a failed import no longer loses data.
 
 </td>
 </tr>
 </table>
 
-#### 🌧️ Team weather projects · Smart India Hackathon 2026 · MoES / NCMRWF
+**Latest merged**
+
+<!-- PRS:START -->
+| Project | Merged pull request | Date |
+| :-- | :-- | :-- |
+| <img src="https://github.com/holoviz.png?size=40" width="16" height="16"/> [holoviz/panel](https://github.com/holoviz/panel) | [Draw interactive Matplotlib at the browser's device pixel ratio](https://github.com/holoviz/panel/pull/9309) | 13 Dec 2026 |
+| <img src="https://github.com/cytoscape.png?size=40" width="16" height="16"/> [cytoscape/cytoscape-web](https://github.com/cytoscape/cytoscape-web) | [Bring api-types and feature docs up to date with 1.1.0](https://github.com/cytoscape/cytoscape-web/pull/1010) | 11 Dec 2026 |
+| <img src="https://github.com/holoviz.png?size=40" width="16" height="16"/> [holoviz/panel](https://github.com/holoviz/panel) | [Draw the Pipeline progress diagram on a transparent background](https://github.com/holoviz/panel/pull/9297) | 11 Dec 2026 |
+| <img src="https://github.com/holoviz.png?size=40" width="16" height="16"/> [holoviz/panel](https://github.com/holoviz/panel) | [Let input widgets follow an explicit height in the Material and Fast designs](https://github.com/holoviz/panel/pull/9280) | 11 Dec 2026 |
+| <img src="https://github.com/holoviz.png?size=40" width="16" height="16"/> [holoviz/panel](https://github.com/holoviz/panel) | [Show hierarchical index labels as text when the index levels differ in kind](https://github.com/holoviz/panel/pull/9284) | 10 Dec 2026 |
+| <img src="https://github.com/holoviz.png?size=40" width="16" height="16"/> [holoviz/panel](https://github.com/holoviz/panel) | [Apply Styler cell styles to hierarchical Tabulator rows](https://github.com/holoviz/panel/pull/9279) | 9 Dec 2026 |
+
+<sub>Updated daily by a GitHub Action · 13 merged upstream so far</sub>
+<!-- PRS:END -->
+
+## 🛠️ Things I've built
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://play.google.com/store/apps/details?id=com.app.arrow_verse"><img src="assets/projects/arrow.png" alt="ArrowVerse"/></a>
+
+### 🏹 ArrowVerse
+Real-time multiplayer puzzle game, **published on Google Play**. 50 handcrafted levels, 1v1 rooms over Pusher with state in Redis, procedural levels checked for solvability.
+
+[Google Play](https://play.google.com/store/apps/details?id=com.app.arrow_verse) · [Play on the web](https://arrow-game-web.vercel.app) · [Code](https://github.com/FrustratedBoy420/Arrow-Game)<br/>
+<sub>`React Native` `Expo` `TypeScript` `Pusher` `Redis`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://jacquard-ai.com/"><img src="assets/projects/jacquard.png" alt="Jacquard AI"/></a>
+
+### 🧵 Jacquard AI
+Turns textile photos and sketches into production-ready Jacquard loom files through a two-stage Gemini Vision and OpenCV pipeline. Runs on AWS.
+
+[Live product](https://jacquard-ai.com/)<br/>
+<sub>`React 19` `FastAPI` `OpenCV` `Gemini` `BullMQ` `AWS`</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/FrustratedBoy420/SatQuery"><img src="assets/projects/satquery-ws.png" alt="SatQuery AI"/></a>
+
+### 🛰️ SatQuery AI
+Agentic assistant for satellite imagery, built for an ISRO problem at Smart India Hackathon 2026. Answers plain-language questions about optical and SAR imagery, with evidence.
+
+[Code](https://github.com/FrustratedBoy420/SatQuery)<br/>
+<sub>`Python` `Vision-language models` `React` `Docker`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/FrustratedBoy420/kitty-bill-splitter"><img src="assets/projects/kitty-home.jpg" alt="Kitty"/></a>
+
+### 🐱 Kitty
+Bill splitter that is exact to the cent. Idempotent payments, so a share is never paid twice; 54 tests run against a real D1 database.
+
+[Code](https://github.com/FrustratedBoy420/kitty-bill-splitter)<br/>
+<sub>`TypeScript` `Hono` `Cloudflare Workers` `D1`</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://optanex-the-eye-care-package.vercel.app"><img src="assets/projects/optanex.png" alt="OptaNex"/></a>
+
+### 👁️ OptaNex
+Eye-care app; I led backend and ML. Retina models at 85% (diabetic retinopathy) and 95% (AMD). HackWise finalist, top 30 of 2,000+ teams.
+
+[Live site](https://optanex-the-eye-care-package.vercel.app) · [DR API](https://github.com/FrustratedBoy420/DR-Model) · [IRIS bot](https://github.com/FrustratedBoy420/Iris-ChatBot)<br/>
+<sub>`FastAPI` `TensorFlow` `Keras` `Gemini`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://req-gen-83ef.vercel.app/"><img src="assets/projects/reqgen.png" alt="ReqGen"/></a>
+
+### 🧭 ReqGen <sub>· my first project</sub>
+Turns a project idea into a structured plan (scope, features, timeline, cost, stack) in under five seconds. JWT auth with refresh tokens in httpOnly cookies.
+
+[Live demo](https://req-gen-83ef.vercel.app/) · [Code](https://github.com/FrustratedBoy420/ReqGen)<br/>
+<sub>`Express` `MongoDB` `Groq` `JWT`</sub>
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More projects</b></summary>
+<br/>
 
 | Project | What it does | Stack |
 | :-- | :-- | :-- |
-| [**Samanvay** (PS26081)](https://github.com/FrustratedBoy420/081) | Blends physics weather models (ECMWF, GFS) with AI models (GraphCast, Pangu, FuXi, GenCast, AIFS). Weights adapt per grid cell, lead time, season and regime. Day-3 RMSE drops 4.8–12.6% against the best single model. | `Python` |
-| [**Regime-Aware Rainfall** (PS26080)](https://github.com/FrustratedBoy420/080) | Identifies the monsoon rainfall regime first, then applies a regime-specific bias correction to raw NWP rainfall forecasts. | `Python` |
+| [Chat agent with memory](https://github.com/FrustratedBoy420/minimi-chat-agent) | Tells you, with sources and dates, what changed since you last asked | `Next.js` `AI SDK` `PGlite` |
+| [Samanvay (PS26081)](https://github.com/FrustratedBoy420/081) | Team project, SIH 2026: blends physics and AI weather models per grid cell and lead time | `Python` |
+| [Regime-aware rainfall (PS26080)](https://github.com/FrustratedBoy420/080) | Team project, SIH 2026: bias-corrects rainfall forecasts per monsoon regime | `Python` |
+| [eSim Tool Manager](https://github.com/FrustratedBoy420/esim-tool-manager) | Installs and checks eSim's toolchain on Linux, Windows and macOS (FOSSEE) | `Python` `PyQt6` |
+| [wsysdiag](https://github.com/FrustratedBoy420/Adaptive-CLI-System-Diagnostics---Configuration-Tool) | Windows diagnostics that adapt to the machine they run on | `Python` `WMI` |
+| [CSVMind](https://github.com/FrustratedBoy420/CSVMind) | Maps any CSV layout onto a CRM schema with an LLM | `Next.js` `Express` |
+| [Apple scab detection](https://github.com/FrustratedBoy420/Detection-of-Apple-Scab) | Four CNNs compared on hyperspectral leaf scans | `PyTorch` |
 
-<sub>Team repos: [shreyashsri79/081](https://github.com/shreyashsri79/081) · [shreyashsri79/080](https://github.com/shreyashsri79/080)</sub>
+</details>
 
-<sub>Earlier ML work: [OptaNex](https://github.com/Heeraljiwnani/Optanex-the-eye-care-package-) eye-care backends ([IRIS chatbot](https://github.com/FrustratedBoy420/Iris-ChatBot) · [Diabetic Retinopathy API](https://github.com/FrustratedBoy420/DR-Model) · [AMD API](https://github.com/FrustratedBoy420/AMD-Detection)) · [Apple scab detection from hyperspectral scans](https://github.com/FrustratedBoy420/Detection-of-Apple-Scab)</sub>
-
-## Open Source
-
-| Repository | Contributions |
-| :-- | :-- |
-| [cytoscape/cytoscape-web](https://github.com/cytoscape/cytoscape-web/pulls?q=author%3AFrustratedBoy420) | Table browser "apply to selected" fix, ADR update, selection restore on load, clipboard error reporting |
-| [nodejs/userland-migrations](https://github.com/nodejs/userland-migrations/pulls?q=author%3AFrustratedBoy420) | Codemods for deprecations DEP0201, DEP0210, DEP0211 |
-| [zulip/zulipbot](https://github.com/zulip/zulipbot/pulls?q=author%3AFrustratedBoy420) | PR size-label thresholds that honor `size.exclude` |
-| [AOSSIE-Org/IndexedDB-Import-Export](https://github.com/AOSSIE-Org/IndexedDB-Import-Export/pulls?q=author%3AFrustratedBoy420) | Keep the database intact when an overwrite import is blocked |
-
-## Tools I Use
+## ⚡ Tech stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=ts,js,py,java,nextjs,react,nodejs,express,threejs,mongodb,postgres,redis,docker,vercel,git&perline=15" alt="Tech stack"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,nodejs,express,fastapi,react,nextjs,vite,tailwind,postgres,mongodb,redis,supabase,cloudflare,aws,docker,vercel,git,githubactions,tensorflow,pytorch,opencv&perline=12&theme=dark">
+  <img src="https://skillicons.dev/icons?i=ts,js,py,java,nodejs,express,fastapi,react,nextjs,vite,tailwind,postgres,mongodb,redis,supabase,cloudflare,aws,docker,vercel,git,githubactions,tensorflow,pytorch,opencv&perline=12&theme=light" alt="TypeScript, JavaScript, Python, Java, Node.js, Express, FastAPI, React, Next.js, Vite, Tailwind, PostgreSQL, MongoDB, Redis, Supabase, Cloudflare, AWS, Docker, Vercel, Git, GitHub Actions, TensorFlow, PyTorch, OpenCV"/>
+</picture>
 </p>
 
-## Activity
+## 📈 Activity
 
 <div align="center">
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=FrustratedBoy420&show_icons=true&theme=github_dark&hide_border=true&count_private=true&hide_title=true" alt="GitHub stats"/>
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FrustratedBoy420&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Top languages"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=FrustratedBoy420&show_icons=true&hide_border=true&count_private=true&theme=github_dark&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&ring_color=3fb950">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=FrustratedBoy420&show_icons=true&hide_border=true&count_private=true&bg_color=f2f2ef&title_color=17763f&icon_color=17763f&ring_color=17763f&text_color=161616" alt="GitHub stats"/>
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=FrustratedBoy420&hide_border=true&theme=github-dark-blue&background=0d1117&ring=3fb950&fire=3fb950&currStreakLabel=3fb950">
+  <img height="165" src="https://streak-stats.demolab.com?user=FrustratedBoy420&hide_border=true&background=f2f2ef&ring=17763f&fire=17763f&currStreakLabel=17763f&sideLabels=161616&currStreakNum=161616&sideNums=161616&dates=5b5853" alt="GitHub streak"/>
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FrustratedBoy420/FrustratedBoy420/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/FrustratedBoy420/FrustratedBoy420/output/github-snake.svg" width="100%" alt="Contribution graph being eaten by a snake"/>
+</picture>
+</div>
+
+<div align="center">
+<sub>Banner, contribution count and latest merged PRs rebuild daily from the GitHub API · <a href="https://portfolio-seven-nu-ebcx2eam81.vercel.app">mridul’s portfolio</a></sub>
 </div>

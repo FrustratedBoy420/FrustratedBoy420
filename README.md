@@ -159,12 +159,64 @@ Turns a project idea into a structured plan (scope, features, timeline, cost, st
 
 ## ⚡ Tech stack
 
-<p align="center">
+<table>
+<tr>
+<td width="190"><b>Languages</b></td>
+<td>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,nodejs,express,fastapi,react,nextjs,vite,tailwind,postgres,mongodb,redis,supabase,cloudflare,aws,docker,vercel,git,githubactions,tensorflow,pytorch,opencv&perline=12&theme=dark">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,java,nodejs,express,fastapi,react,nextjs,vite,tailwind,postgres,mongodb,redis,supabase,cloudflare,aws,docker,vercel,git,githubactions,tensorflow,pytorch,opencv&perline=12&theme=light" alt="TypeScript, JavaScript, Python, Java, Node.js, Express, FastAPI, React, Next.js, Vite, Tailwind, PostgreSQL, MongoDB, Redis, Supabase, Cloudflare, AWS, Docker, Vercel, Git, GitHub Actions, TensorFlow, PyTorch, OpenCV"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cjava%2Cc%2Ccpp&theme=dark">
+  <img height="44" src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cjava%2Cc%2Ccpp&theme=light" alt="TypeScript, JavaScript, Python, Java, C, C++"/>
 </picture>
-</p>
+</td>
+</tr>
+<tr>
+<td width="190"><b>Backend</b></td>
+<td>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cfastapi%2Cpostgres%2Cmongodb%2Credis&theme=dark">
+  <img height="44" src="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cfastapi%2Cpostgres%2Cmongodb%2Credis&theme=light" alt="Node.js, Express, FastAPI, PostgreSQL, MongoDB, Redis"/>
+</picture>
+</td>
+</tr>
+<tr>
+<td width="190"><b>Frontend & mobile</b></td>
+<td>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Cvite%2Ctailwind%2Chtml%2Ccss&theme=dark">
+  <img height="44" src="https://skillicons.dev/icons?i=react%2Cnextjs%2Cvite%2Ctailwind%2Chtml%2Ccss&theme=light" alt="React and React Native, Next.js, Vite, Tailwind CSS, HTML, CSS"/>
+</picture>
+</td>
+</tr>
+<tr>
+<td width="190"><b>Cloud & DevOps</b></td>
+<td>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws%2Cazure%2Ccloudflare%2Cvercel%2Csupabase%2Cdocker%2Cgithubactions&theme=dark">
+  <img height="44" src="https://skillicons.dev/icons?i=aws%2Cazure%2Ccloudflare%2Cvercel%2Csupabase%2Cdocker%2Cgithubactions&theme=light" alt="AWS, Azure, Cloudflare Workers, Vercel, Supabase, Docker, GitHub Actions"/>
+</picture>
+</td>
+</tr>
+<tr>
+<td width="190"><b>AI & computer vision</b></td>
+<td>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tensorflow%2Cpytorch%2Csklearn%2Copencv&theme=dark">
+  <img height="44" src="https://skillicons.dev/icons?i=tensorflow%2Cpytorch%2Csklearn%2Copencv&theme=light" alt="TensorFlow and Keras, PyTorch, scikit-learn, OpenCV"/>
+</picture>
+</td>
+</tr>
+<tr>
+<td width="190"><b>Tools</b></td>
+<td>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cpostman%2Clinux&theme=dark">
+  <img height="44" src="https://skillicons.dev/icons?i=git%2Cgithub%2Cpostman%2Clinux&theme=light" alt="Git, GitHub, Postman, Linux"/>
+</picture>
+</td>
+</tr>
+</table>
+
+<sub>Also: Pusher and Socket.IO for real-time, Hono, BullMQ, Terraform, Expo, Gemini and Groq APIs, Vitest and fast-check.</sub>
 
 ## 📈 Activity
 

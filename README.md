@@ -54,14 +54,14 @@ The existing database now stays intact when an overwrite import is blocked, so a
 <!-- PRS:START -->
 | Project | Merged pull request | Date |
 | :-- | :-- | :-- |
+| <img src="https://github.com/cytoscape.png?size=40" width="16" height="16"/> [cytoscape/cytoscape-web](https://github.com/cytoscape/cytoscape-web) | [Ignore empty cells when inferring a column type](https://github.com/cytoscape/cytoscape-web/pull/1087) | 15 Dec 2026 |
 | <img src="https://github.com/holoviz.png?size=40" width="16" height="16"/> [holoviz/panel](https://github.com/holoviz/panel) | [Draw interactive Matplotlib at the browser's device pixel ratio](https://github.com/holoviz/panel/pull/9309) | 13 Dec 2026 |
 | <img src="https://github.com/cytoscape.png?size=40" width="16" height="16"/> [cytoscape/cytoscape-web](https://github.com/cytoscape/cytoscape-web) | [Bring api-types and feature docs up to date with 1.1.0](https://github.com/cytoscape/cytoscape-web/pull/1010) | 11 Dec 2026 |
 | <img src="https://github.com/holoviz.png?size=40" width="16" height="16"/> [holoviz/panel](https://github.com/holoviz/panel) | [Draw the Pipeline progress diagram on a transparent background](https://github.com/holoviz/panel/pull/9297) | 11 Dec 2026 |
 | <img src="https://github.com/holoviz.png?size=40" width="16" height="16"/> [holoviz/panel](https://github.com/holoviz/panel) | [Let input widgets follow an explicit height in the Material and Fast designs](https://github.com/holoviz/panel/pull/9280) | 11 Dec 2026 |
 | <img src="https://github.com/holoviz.png?size=40" width="16" height="16"/> [holoviz/panel](https://github.com/holoviz/panel) | [Show hierarchical index labels as text when the index levels differ in kind](https://github.com/holoviz/panel/pull/9284) | 10 Dec 2026 |
-| <img src="https://github.com/holoviz.png?size=40" width="16" height="16"/> [holoviz/panel](https://github.com/holoviz/panel) | [Apply Styler cell styles to hierarchical Tabulator rows](https://github.com/holoviz/panel/pull/9279) | 9 Dec 2026 |
 
-<sub>Updated daily by a GitHub Action · 13 merged upstream so far</sub>
+<sub>Updated daily by a GitHub Action · 14 merged upstream so far</sub>
 <!-- PRS:END -->
 
 ## 🛠️ Things I've built

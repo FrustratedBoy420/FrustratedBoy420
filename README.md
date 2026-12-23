@@ -54,14 +54,14 @@ The existing database now stays intact when an overwrite import is blocked, so a
 <!-- PRS:START -->
 | Project | Merged pull request | Date |
 | :-- | :-- | :-- |
+| <img src="https://github.com/holoviz.png?size=40" width="16" height="16"/> [holoviz/panel](https://github.com/holoviz/panel) | [Sort Gauge color thresholds before passing them to ECharts](https://github.com/holoviz/panel/pull/9454) | 22 Dec 2026 |
 | <img src="https://github.com/checkstyle.png?size=40" width="16" height="16"/> [checkstyle/checkstyle](https://github.com/checkstyle/checkstyle) | [Issue #21417: Replace multiline concatenations in XpathRegressionUnusedCatchParameterShouldBeUnnamedTest](https://github.com/checkstyle/checkstyle/pull/23484) | 18 Dec 2026 |
 | <img src="https://github.com/nodejs.png?size=40" width="16" height="16"/> [nodejs/userland-migrations](https://github.com/nodejs/userland-migrations) | [Leave relative url.parse() calls unchanged](https://github.com/nodejs/userland-migrations/pull/582) | 16 Dec 2026 |
 | <img src="https://github.com/nodejs.png?size=40" width="16" height="16"/> [nodejs/userland-migrations](https://github.com/nodejs/userland-migrations) | [Migrate HTTP/2 'aborted' listeners to 'close'](https://github.com/nodejs/userland-migrations/pull/580) | 16 Dec 2026 |
 | <img src="https://github.com/cytoscape.png?size=40" width="16" height="16"/> [cytoscape/cytoscape-web](https://github.com/cytoscape/cytoscape-web) | [Ignore empty cells when inferring a column type](https://github.com/cytoscape/cytoscape-web/pull/1087) | 15 Dec 2026 |
 | <img src="https://github.com/holoviz.png?size=40" width="16" height="16"/> [holoviz/panel](https://github.com/holoviz/panel) | [Draw interactive Matplotlib at the browser's device pixel ratio](https://github.com/holoviz/panel/pull/9309) | 13 Dec 2026 |
-| <img src="https://github.com/cytoscape.png?size=40" width="16" height="16"/> [cytoscape/cytoscape-web](https://github.com/cytoscape/cytoscape-web) | [Bring api-types and feature docs up to date with 1.1.0](https://github.com/cytoscape/cytoscape-web/pull/1010) | 11 Dec 2026 |
 
-<sub>Updated daily by a GitHub Action · 17 merged upstream so far</sub>
+<sub>Updated daily by a GitHub Action · 18 merged upstream so far</sub>
 <!-- PRS:END -->
 
 ## 🛠️ Things I've built
